@@ -13,4 +13,4 @@ Aprendendo Python e SQL do zero, com foco em me tornar Data Engineer Junior.
 Trabalhar com pipelines de dados e ETL nos próximos 18 meses.
 
 ## Contato
-LinkedIn: (www.linkedin.com/in/narjorye-cristiny-mascarenhas-rodrigues-488a67346)
+LinkedIn: (www.linkedin.com/in/narjorye-dados)
