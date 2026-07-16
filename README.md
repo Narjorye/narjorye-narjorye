@@ -1,16 +1,12 @@
-# Olá, eu sou a Narjorye!
+### Olá, eu sou a Narjorye 👋
 
-Tenho 21 anos e estou construindo minha carreira em Engenharia de Dados.
-Aprendendo Python e SQL do zero, com foco em me tornar Data Engineer Junior.
+🎯 Futura Engenheira de Dados, construindo minha carreira em tecnologia do zero.
 
-## Tecnologias que estou aprendendo
-- Python
-- SQL
-- Pandas (em breve)
-- Git e GitHub
+🌱 Atualmente estudando:
+- Python e SQL
+- Cursando ADS (Análise e Desenvolvimento de Sistemas)
+- Análise de Dados (Excel avançado, Power BI)
 
-## Objetivo
-Trabalhar com pipelines de dados e ETL nos próximos 18 meses.
+🚀 Próximo passo: Engenharia de Dados (ETL, Airflow, Cloud)
 
-## Contato
-LinkedIn: (www.linkedin.com/in/narjorye-dados)
+📫 Me encontre no LinkedIn (www.linkedin.com/in/narjorye-dados)
